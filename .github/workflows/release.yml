@@ -65,15 +65,15 @@ jobs:
       uses: dtolnay/rust-toolchain@stable
 
     - name: Publish sb to crates.io
-      run: cargo publish -p sb --token ${{ secrets.CRATES_IO_TOKEN }}
+      run: cargo publish -p sb --token ${{ secrets.CARGO_REGISTRY_TOKEN }}
       continue-on-error: true
 
     - name: Publish sdisk to crates.io
-      run: cargo publish -p sdisk --token ${{ secrets.CRATES_IO_TOKEN }}
+      run: cargo publish -p sdisk --token ${{ secrets.CARGO_REGISTRY_TOKEN }}
       continue-on-error: true
 
     - name: Publish cli to crates.io
-      run: cargo publish -p cli --token ${{ secrets.CRATES_IO_TOKEN }}
+      run: cargo publish -p cli --token ${{ secrets.CARGO_REGISTRY_TOKEN }}
       continue-on-error: true
 
   # Build release binaries for Linux and Windows
